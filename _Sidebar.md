@@ -8,7 +8,6 @@
    * #### 📚 [사용 라이브러리](https://github.com/haeyong9701/weekly8-modal/wiki/사용-라이브러리)
    * #### 🔡 [코드 컨벤션](https://github.com/haeyong9701/weekly8-modal/wiki/코드-컨벤션)
    * #### 🕸 [Git 전략](https://github.com/haeyong9701/weekly8-modal/wiki/Git-전략)
-   * #### 🌊 [TailwindCSS 설정](https://github.com/haeyong9701/weekly8-modal/wiki/TailwindCSS-설정)
    * #### 🤯 [발생한 문제들과 해결 방법](https://github.com/haeyong9701/weekly8-modal/wiki/발생한-문제들과-해결-방법)
 
 * ## 팀 문서
