@@ -14,7 +14,6 @@
 * ## 팀 문서
    * #### 🏰 [그라운드룰](https://github.com/haeyong9701/weekly8-modal/wiki/그라운드-룰)
    * #### 📜 [회의&회고 기록](https://github.com/haeyong9701/weekly8-modal/wiki/회의&회고-기록)
-   * #### 🗒️ [이번 프로젝트로 느낀 점](https://github.com/haeyong9701/weekly8-modal/wiki/이번-프로젝트로-느낀-점)
 
 
 
