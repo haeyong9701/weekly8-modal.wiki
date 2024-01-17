@@ -1,5 +1,7 @@
-![nav](https://github.com/codeit-sprint-team1/Taskify/assets/101549519/21470f01-b6a2-4c8c-9902-c1c88640c6bc)
+<img width="300" alt="스크린샷 2024-01-02 오후 2 59 29" src="https://github.com/haeyong9701/weekly8-modal/assets/72595163/3fb14239-07ea-408c-bd50-6393ce0aa34e">
+
 ## Taskify
+
 칸반보드를 활용한 일정 정리 서비스
 
 ## 개발 기간
