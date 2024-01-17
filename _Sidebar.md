@@ -10,8 +10,8 @@
    * #### 🕸 [Git 전략](https://github.com/haeyong9701/weekly8-modal/wiki/Git-전략)
 
 * ## 팀 문서
-   * #### 🏰 [팀 규칙](https://github.com/haeyong9701/weekly8-modal/wiki/팀-규칙)
    * #### 📜 [회의&회고 기록](https://github.com/haeyong9701/weekly8-modal/wiki/회의&회고-기록)
+   * #### 🏰 [팀 규칙](https://github.com/haeyong9701/weekly8-modal/wiki/팀-규칙)
 
 
 
