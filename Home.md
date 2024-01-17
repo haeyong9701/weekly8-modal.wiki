@@ -7,4 +7,4 @@
 
 ## 배포 주소
 
-### <a href="https://taski-fy.vercel.app/" target="_blank" rel="noopener noreferrer">Taskify</a>
+### <a href="https://www.naver.com" target="_blank" rel="noopener noreferrer">Naver</a>
